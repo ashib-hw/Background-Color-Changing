@@ -1,0 +1,94 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    overflow-x: hidden;
+}
+h1,h2 {
+    font-size: 40px;
+    font-weight: 1000;
+    margin-bottom: 10px;
+}
+h3{
+    font-size: 20px;
+    font-weight: 1000;
+}
+p{
+    font-size: 20px;
+    font-weight: 1000;
+    margin-top: 20px;
+}
+
+.hero{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+img{
+    width: 200px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgba(23, 23, 23, 0.7);
+    box-shadow: 10px 20px 10px;
+    flex-wrap: wrap;  /* ✅ Boxes wrap ho jayenge small screen par */
+}
+.box{
+    width: 80px;
+    height: 80px;
+    border: 1px solid black;
+    border-radius: 50%;
+    background-color: rgba(23, 23, 23, 0.7);
+    box-shadow: 13px 2px 15px;
+    /* ✅ Smooth background + scale + shadow transition */
+    transition: background-color 0.8s ease,transform 0.3s ease,box-shadow 0.3s ease;   
+}
+.box:hover {
+  transform: scale(1.1); /* thoda bada ho jaye */
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6); /* hover par soft glow */
+}
+#box1{
+    background-color:#eb39dc;
+}
+#box2{
+    background-color: #CC66DA;
+}
+#box3{
+    background-color: #A5158C;
+}
+#box4{
+    background-color: #9929EA;
+}
+#box5{
+    background-color: #600767;
+}
+@media (max-width: 500px) {
+  .box {
+    width: 60px;
+    height: 60px;
+  }
+  img {
+    width: 150px;
+  }
+  h1 {
+    font-size: 26px;
+  }
+  p {
+    font-size: 16px;
+  }
+}
